@@ -1,0 +1,15 @@
+{
+  "name": "qa-treino-ci",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Repositório de treino para ver o CI ficar verde e vermelho",
+  "scripts": {},
+  "keywords": [],
+  "author": "World IT Mission",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12"
+  }
+}
